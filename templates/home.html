@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+  {%include 'cabecera.html'%}
+
+  <body>
+    <main class="contenedor1">
+      <section class="icons-container">
+        <div class="icons">
+          <i class="bx bx-heart-circle bx-tada"> </i>
+          <div class="content">
+            <h3 class="masked-text">Disenios Exclusivos</h3>
+          </div>
+        </div>
+
+        <div class="icons">
+          <i class="bx bx-palette bx-tada"></i>
+          <div class="content">
+            <h3 class="masked-text">Variedad De Colores</h3>
+          </div>
+        </div>
+
+        <div class="icons">
+          <i class="bx bx-dollar-circle bx-tada"></i>
+          <div class="content">
+            <h3 class="masked-text">Precios Exclusivos</h3>
+          </div>
+        </div>
+
+        <div class="icons">
+          <i class="bx bx-list-ol bx-tada"></i>
+          <div class="content">
+            <h3 class="masked-text">Variedad De Tallas</h3>
+          </div>
+        </div>
+      </section>
+
+      <section class="tenisProductos" id="tenisProductos">
+        <h1 class="heading"><span>Tenis</span></h1>
+
+        <div class="swiper card-slider">
+          <div id="Pintando1" class="swiper-wrapper">
+            <div class="swiper-slide">
+              <div class="animacioncard box">
+                <div class="icons">
+                  <span>Precio: </span> <span>Q.600.00</span>
+                </div>
+                <div class="image">
+                  <img src="/static/img/tenis1.png" alt="" />
+                </div>
+                <div class="content">
+                  <div class="descripcionProducto">
+                    <h2>Tenis Polo</h2>
+                    <h4>Tenis deportivos color smarty naranja</h4>
+                  </div>
+                  <div class="btn-box btncard service-btn">
+                    <button id="btnTarget1" value="idElement" class="btncuatro">
+                      <img src="/static/img/finger-touch.svg" alt="Icono" />
+
+                      Ver
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="animacioncard box">
+                <div class="icons">
+                  <span>Precio: </span><span>Q.125.00</span>
+                </div>
+                <div class="image">
+                  <img src="/static/img/tenis3.png" alt="" />
+                </div>
+                <div class="content">
+                  <div class="descripcionProducto">
+                    <h2>Tenis Polo</h2>
+                    <h4>Tenis Deportivos runner maxLight version arco Iris</h4>
+                  </div>
+                  <div class="btn-box btncard service-btn">
+                    <button id="btnTarget1" value="idElement" class="btncuatro">
+                      <img src="/static/img/finger-touch.svg" alt="Icono" />
+                      Ver
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="animacioncard box">
+                <div class="icons">
+                  <span>Precio: </span> <span>Q.765.00</span>
+                </div>
+                <div class="image">
+                  <img src="/static/img/tenis4.png" alt="" />
+                </div>
+                <div class="content">
+                  <div class="descripcionProducto">
+                    <h2>Tenis Polo</h2>
+                    <h4>Fitnees shoes marca pato</h4>
+                  </div>
+                  <div class="btn-box btncard service-btn">
+                    <button id="btnTarget1" value="idElement" class="btncuatro">
+                      <img src="/static/img/finger-touch.svg" alt="Icono" />
+                      Ver
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="animacioncard box">
+                <div class="icons">
+                  <span>Precio: </span> <span>Q.123.00</span>
+                </div>
+                <div class="image">
+                  <img src="/static/img/tenis5.png" alt="" />
+                </div>
+                <div class="content">
+                  <div class="descripcionProducto">
+                    <h2>Tenis Polo</h2>
+                    <h4>
+                      Tenis premium importado china doble suela extrafina
+                      fitnees shoes
+                    </h4>
+                  </div>
+                  <div class="btn-box btncard service-btn">
+                    <button id="btnTarget1" value="idElement" class="btncuatro">
+                      <img src="/static/img/finger-touch.svg" alt="Icono" />
+                      Ver
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-button-next"></div>
+          <div class="swiper-button-prev"></div>
+          <div class="swiper-pagination"></div>
+        </div>
+      </section>
+
+      <section class="newsletter">
+        <form action="">
+          <h3>Trabajando con Pasión!!</h3>
+          <input
+            type="email"
+            name="txtbuscarp"
+            placeholder="Buscar Producto"
+            id="txtbuscarp"
+            class="box"
+          />
+          <input type="submit" value="Buscar" class="btn" />
+        </form>
+      </section>
+    </main>
+
+    {% include 'pie.html'%}
+  </body>
+</html>
